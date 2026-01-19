@@ -20,7 +20,7 @@
           "C) Optimisation des hyperparamètres",
           "D) Documentation du code"
         ],
-        "answer": "_______B_________"
+        "answer": "B"
       },
       
       "q02": {
@@ -32,7 +32,7 @@
           "C) Déploiement d'applications web",
           "D) Visualisation de données"
         ],
-        "answer": "________B________"
+        "answer": "B"
       },
       
       "q03": {
@@ -44,7 +44,7 @@
           "C) Le serveur tombe en panne",
           "D) Les utilisateurs changent leurs habitudes"
         ],
-        "answer": "________B________"
+        "answer": "B"
       },
       
       "q04": {
@@ -56,7 +56,7 @@
           "C) Un accès gratuit aux données",
           "D) Une interface utilisateur graphique"
         ],
-        "answer": "_______B_________"
+        "answer": "B"
       },
       
       "q05": {
@@ -68,7 +68,7 @@
           "C) Recall uniquement",
           "D) Nombre total de prédictions correctes"
         ],
-        "answer": "______B__________"
+        "answer": "B"
       },
       
       "q06": {
@@ -80,7 +80,7 @@
           "C) Une accélération de l'entraînement",
           "D) Une réduction de la consommation mémoire"
         ],
-        "answer": "_______B_________"
+        "answer": "B"
       },
       
       "q07": {
@@ -92,7 +92,7 @@
           "C) API REST avec load balancer",
           "D) Base de données relationnelle"
         ],
-        "answer": "_______C_________"
+        "answer": "C"
       },
       
       "q08": {
@@ -104,7 +104,7 @@
           "C) Suppression de la variable",
           "D) Conversion en numérique simple (1, 2, 3...)"
         ],
-        "answer": "________B________"
+        "answer": "B"
       },
       
       "q09": {
@@ -116,7 +116,7 @@
           "C) Nombre de lignes de code",
           "D) Pourcentage d'erreurs 5xx"
         ],
-        "answer": "________C________"
+        "answer": "C"
       },
       
       "q10": {
@@ -128,7 +128,7 @@
           "C) Le temps d'exécution du modèle",
           "D) La complexité algorithmique"
         ],
-        "answer": "______B__________"
+        "answer": "B"
       }
     },
     
@@ -142,7 +142,7 @@
           "accuracy = 0.85"
         ],
         "code_template": "mlflow.________________('accuracy', accuracy)",
-        "answer": "_______log_metric_________"
+        "answer": "log_metric"
       },
       
       "c02": {
